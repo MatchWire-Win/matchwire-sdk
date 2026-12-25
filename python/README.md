@@ -1,5 +1,7 @@
 # matchwire.win — Python client
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-matchwire-win-matchwire-sdk-24c2c423/badge.svg)](https://www.tensorblock.co/mcp/servers/github-matchwire-win-matchwire-sdk-24c2c423)
+
 **Mapped prediction-market data for Python.** One row per game, matched across **Kalshi, Polymarket US, Polymarket International and Predict.fun**, each venue's own market id left intact. Mapping only — no prices.
 
 Standard library only. Python 3.9+.

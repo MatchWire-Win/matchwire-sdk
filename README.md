@@ -2,6 +2,8 @@
 
 # matchwire.win
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-matchwire-win-matchwire-sdk-24c2c423/badge.svg)](https://www.tensorblock.co/mcp/servers/github-matchwire-win-matchwire-sdk-24c2c423)
+
 **Mapped prediction-market data for Node.js and Python.** One client, no dependencies: `matchwire.win` returns **one row per game**, matched across **Kalshi, Polymarket US, Polymarket International and Predict.fun**, with each venue's own market id left intact — the pieces you need to compare a Kalshi API market with its Polymarket API twin without owning a reconciliation job.
 
 Market types are matched too: winners, spreads and handicaps, totals and props. The line is part of the match, so `over 45.5` is never confused with `over 48.5`.
